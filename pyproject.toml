@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "empi-lb3"
+version = "0.1.0"
+description = ""
+authors = ["RuslanUC <dev_ruslan_uc@protonmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pyspark = "^4.0.1"
+numpy = "^2.3.5"
+qiskit = "^2.2.3"
+qiskit-aer = "^0.17.2"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
